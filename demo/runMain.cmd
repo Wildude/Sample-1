@@ -1,0 +1,1 @@
+mvnw.cmd spring-boot:run -Dspring-boot.run.main-class=main.Main
